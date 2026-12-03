@@ -1,0 +1,5 @@
+# Dependensi untuk MENJALANKAN dashboard (cukup ini untuk deploy di PythonAnywhere)
+dash>=2.18
+plotly>=5.24
+pandas>=2.0
+numpy>=1.24

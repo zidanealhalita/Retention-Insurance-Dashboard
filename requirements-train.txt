@@ -1,0 +1,4 @@
+# Tambahan dependensi untuk MELATIH ULANG model (python train_model.py)
+-r requirements.txt
+scikit-learn>=1.3
+joblib>=1.3
